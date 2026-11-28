@@ -161,6 +161,16 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/bharatgen-consortium-workshop-2026/";
+            },},{id: "news-talk-at-the-workshop-on-computation-in-the-indic-tradition-hariharapura",
+          title: 'Talk at the Workshop on Computation in the Indic Tradition, Hariharapura',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/hariharapura-workshop-2026/";
+            },},{id: "news-paper-accepted-at-bhasha-2026-icon-2026",
+          title: 'Paper Accepted at BHASHA 2026 @ ICON 2026',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/bhasha-2026-data-augmentation-acceptance/";
             },},{id: "projects-trustworthy-and-explainable-llms-for-indian-languages",
           title: 'Trustworthy and Explainable LLMs for Indian Languages',
           description: "Funded by the ANRF PM Early Career Research Grant, this project develops trustworthy and explainable LLMs for Indian languages",
@@ -261,6 +271,11 @@ ninja.data = [{
           description: "A Sanskrit grammar bot for Telegram",
           section: "Projects",handler: () => {
               window.location.href = "/projects/vaiyyakarana/";
+            },},{id: "teachings-mechanistic-interpretability-of-language-models",
+          title: 'Mechanistic Interpretability of Language Models',
+          description: "A half-semester elective on probing, vocabulary lenses, causal interventions, sparse autoencoders, and circuit discovery, with an emphasis on Indian and multilingual language models.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/cl3-412-mechanistic-interpretability/";
             },},{id: "teachings-information-retrieval",
           title: 'Information Retrieval',
           description: "A comprehensive course on the principles, algorithms, and systems used to retrieve relevant information at scale, spanning classical lexical models, neural retrieval, Knowledge Graphs, and RAG systems.",
