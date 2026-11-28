@@ -21,7 +21,7 @@
   abstract  = "Indian languages permit considerable word-order variation without change in meaning, yet semantic parsers trained on canonical data may not generalize across such variation. Meaning-preserving word-order variation poses a challenge for semantic parsing, as different surface forms can express the same underlying meaning. We study structured data augmentation for multilingual semantic parsing and compare two strategies: dependency-tree (DT) rotation, which reorders syntactic fragments, and word-grouping (WG) augmentation, which reorders semantically cohesive word groups as atomic units. We construct human-reordered test sets for Hindi (493) and Malayalam (450) and a verified LLM-reordered test set for Bengali (213). Starting from a 5K-example low-resource setting, we evaluate both methods, with and without a contrastive objective, against random word shuffling and a larger-data reference across two encoder-decoder models and three small decoder-only language models. Structured augmentation significantly improves over the 5K baseline in 6 of 15 model-language pairs, but its benefits depend strongly on the model and language: it outperforms random shuffling only in some settings and does not match the gains from additional naturally occurring training data. Our results highlight both the potential and the limits of linguistically constrained reordering for robust semantic parsing in Indian languages.",
   abbr      = {BHASHA '26},
   selected  = {false},
-  group_work = {false},
+  group_work = {true},
   bibtex_show = {true}
 }
 
