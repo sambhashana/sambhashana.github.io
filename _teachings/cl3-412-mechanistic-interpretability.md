@@ -15,7 +15,7 @@ time: "Tue/Fri 17:10–18:40"
 
 [Course Portal](https://courses.iiit.ac.in/course/view.php?id=5941){: .btn .btn-sm .btn-outline-primary target="_blank"}
 
-**Course:** CL3.412 · 2 credits · Monsoon 2026–27 (H2, 25 September–30 November 2026)  
+**Course:** CL3.412 · 2 credits · Monsoon 2026 (H2, 25 September–30 November 2026)  
 **Teaching Assistants:** Avani Sood and Ayush Gupta  
 **Tutorials:** Monday, 17:30–18:30, H-201
 

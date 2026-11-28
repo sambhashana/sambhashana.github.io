@@ -18,7 +18,7 @@ nav_order: 5
 ### upcoming
 ---
 
-- **CL7.401 – Introduction to Natural Language Processing** · IIIT Hyderabad · Spring 2026-27
+- **CL7.401 – Introduction to Natural Language Processing** · IIIT Hyderabad · Spring 2027
 
 <br>
 
@@ -33,7 +33,7 @@ nav_order: 5
 ### previous
 ---
 
-- **[CL3.412 – Mechanistic Interpretability of Language Models]({{ '/teachings/cl3-412-mechanistic-interpretability/' | relative_url }})** · IIIT Hyderabad · Monsoon 2026-27
+- **[CL3.412 – Mechanistic Interpretability of Language Models]({{ '/teachings/cl3-412-mechanistic-interpretability/' | relative_url }})** · IIIT Hyderabad · Monsoon 2026
 - **CS F469 – Information Retrieval** · Instructor In-charge · BITS Pilani, Hyderabad Campus · Sem II 2025-26
 - **CS F212 – Database Systems** · Tutorial Instructor · BITS Pilani, Hyderabad Campus · Sem II 2025-26
 - **CS F212 – Database Systems** · Lab Instructor · BITS Pilani, Hyderabad Campus · Sem I 2025-26
