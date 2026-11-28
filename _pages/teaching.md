@@ -15,6 +15,13 @@ nav_order: 5
 
 <br>
 
+### upcoming
+---
+
+- **CL7.401 – Introduction to Natural Language Processing** · IIIT Hyderabad · Spring 2026-27
+
+<br>
+
 ### current
 ---
 

@@ -30,6 +30,7 @@ page_class: page-about
         <p>Active research areas include:</p>
         <ul>
             <li>Large language models — evaluation, explainability, and hallucination mitigation</li>
+            <li>Mechanistic interpretability of language models, especially for Indian and multilingual models</li>
             <li>Knowledge graphs — construction, repair, and question answering</li>
             <li>Computational linguistics for Indian languages</li>
             <li>Information retrieval, RAG, and GraphRAG</li>
