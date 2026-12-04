@@ -12,7 +12,10 @@ page_class: page-join
 
 The Saṁbhāṣaṇa Research Group works on NLP, computational linguistics, knowledge graphs, and AI — with a focus on Indian and low-resource languages. We welcome applications from students whose interests and experience fit our ongoing projects.
 
-**Supervision capacity and funding are limited.** Selection depends on project fit, relevant skills, availability, and the group's capacity to support the work. Applying does not guarantee a position or financial support. Please state whether you require funding; any available funding will be discussed before you accept a position.
+> ##### high volume of applications
+>
+> Due to the large number of enquiries we receive, we are unable to respond to every message individually. Applications are reviewed periodically, and processing may take several weeks. Only shortlisted applicants will be contacted.
+{: .block-warning }
 
 <br>
 
@@ -26,7 +29,7 @@ The Saṁbhāṣaṇa Research Group works on NLP, computational linguistics, kn
 
 **Student Researchers** — IIIT students can join as student researchers (typically semester-long or year-long engagements). We expect a genuine interest in research and the ability to commit time consistently.
 
-**Interns** — Students from other institutions interested in a research internship can apply through the process below. Please identify a specific project or research question and explain how your experience prepares you to contribute. Internship places depend on available supervision and funding.
+**Interns** — Funded project positions, when available, will be advertised explicitly on this page. Outside of these, *exceptional candidates* from other institutions are welcome to apply for an unpaid research internship of 3–6 months. Please apply through the process below with a specific project or research question in mind. Places depend on available supervision.
 
 <br>
 
@@ -74,26 +77,28 @@ We also welcome students who come with their own ideas. If you have a research q
 
 *please read this page in full before applying*
 
-To express interest in working with the group, complete both steps below and indicate the type of opportunity you are seeking. PhD applicants must also apply through the official IIIT Hyderabad admissions process linked above; the group form and email do not replace that application.
-
-**Step 1.** Fill out the application form:
+To express interest in working with the group, fill out the application form and indicate the type of opportunity you are seeking. PhD applicants must also apply through the official IIIT Hyderabad admissions process linked above; the group form does not replace that application.
 
 <a href="https://forms.gle/yr3qCSCbHSjiQnuC7" target="_blank" class="btn btn-logo-teal rounded">
   <i class="fa-solid fa-arrow-up-right-from-square"></i> Fill out the Application Form
 </a>
 
-**Step 2.** Send an email to <a href="mailto:hrishikeshrt@iiit.ac.in">`hrishikeshrt@iiit.ac.in`</a> with the subject `[Application] <Your Name> — <Project or Research Area>` and attach your CV.
+> ##### apply **only** through the form
+>
+> Applications sent by email will not be considered. Shortlisted applicants will be contacted by email and may be invited to a brief discussion of their submitted work and research interests.
+{: .block-warning }
 
-**Keep the email body within 200 words** and include:
+The form asks for:
 
 - **Specific interest:** Identify one project or paper from this group and give a concrete question or observation about it. If proposing your own idea, explain its connection to the group's work.
 - **Evidence of your work:** Link to one relevant repository, report, or writing sample. State what you personally contributed and one decision you made or difficulty you addressed. Coursework and personal projects are welcome; a publication is not required.
-- **Availability:** State your earliest start date, intended duration, and the hours you can commit each week.
-- **Funding:** State whether you require financial support.
+- **Availability:** Your earliest start date, intended duration, and the hours you can commit each week.
+- **Funding:** Whether you require financial support.
+- **CV:** As a PDF.
 
 Generic statements of enthusiasm, lists of AI terminology, and summaries of our research areas do not help us assess your application. Write in your own words and focus on details you understand. If you use AI or other writing tools, check the result and ensure it accurately represents your own experience and understanding. You should be able to explain everything you submit.
 
-Shortlisted applicants may be invited to a brief discussion of their submitted work and research interests. Please complete both the form and email; incomplete applications may not be reviewed. We may only be able to respond to shortlisted applicants.
+Selection depends on project fit, relevant skills, availability, and our capacity to supervise; applying does not guarantee a position or funding.
 
 <br>
 
