@@ -2,6 +2,41 @@
 ---
 
 % =============================================================================
+% 2027
+% =============================================================================
+
+@inproceedings{terdalkar-krishnapriya-2027-generating,
+  title     = "Generating Technical Terms in {S}anskrit with {LLM}s: A {N}irukta-Inspired Controlled Study",
+  author    = "Terdalkar, Hrishikesh and
+               P S, Krishnapriya",
+  booktitle = "Proceedings of the 9th International Sanskrit Computational Linguistics Symposium (ISCLS 2027)",
+  month     = jan,
+  year      = "2027",
+  address   = "Pune, India",
+  abstract  = "Developing technical vocabulary for Indian languages requires terms that convey specialised concepts accurately while remaining interpretable to their users. We investigate whether Sanskrit's tradition of semantic analysis can guide large language models (LLMs) in generating such terms. Drawing on Yāska's Nirukta, we compare three LLMs on 289 English concepts across 11 domains under nine prompt conditions that isolate an explicit naming procedure, lexically retrieved Dhātupāṭha roots, and retrieved Nirukta passages, alongside a name-only control. The study yields 7,803 outputs and 4,859 distinct concept–term candidates. Four LLM judges evaluate all candidates for accuracy and understandability, while an ongoing evaluation by five human annotators covers 2,864 candidates. Root retrieval lowers human accuracy ratings by 0.16 to 0.67 points on a five-point scale across generators; procedural guidance and the name-only instruction show no clear improvement over the baseline. Retrieved Nirukta passages provide a conditional gain for one generator when combined with the procedure and roots, but performance remains below baseline. LLM judges capture the main retrieval effect yet correlate weakly with human ratings. Expert analysis of 25 purposively selected cases further reveals that acceptable terms can be accompanied by incorrect derivations. These findings highlight limitations of lexical retrieval and model-generated explanations in Sanskrit terminology generation, motivating sense-based evidence selection and independent grammatical verification.",
+  abbr      = {ISCLS '27},
+  selected  = {false},
+  group_work = {true},
+  bibtex_show = {true}
+}
+
+@inproceedings{balasubramanian-etal-2027-mantra,
+  title     = "{MANTRA}: An Entity and Structure-Aware Retrieval Architecture for {S}anskrit Texts",
+  author    = "Balasubramanian, Srinidhi and
+               Terdalkar, Hrishikesh and
+               Bhattacharya, Arnab",
+  booktitle = "Proceedings of the 9th International Sanskrit Computational Linguistics Symposium (ISCLS 2027)",
+  month     = jan,
+  year      = "2027",
+  address   = "Pune, India",
+  abstract  = "Retrieving passages that answer questions about narrative texts such as Itihāsa texts is difficult when characters have multiple names, names have ambiguous referents, and episodes span several passages. Standard lexical and dense retrievers do not explicitly use entity identities to address these problems. We propose MANTRA (Matching using Augmented Named entities for Text Retrieval and question Answering), an entity-aware retrieval method for corpora with entity-linked passages and an alias lexicon. MANTRA detects the entities in a question while allowing for variant spellings and alternative names, scores passages with an entity-level TF-IDF representation, and passes relevance to passages with similar entities. Its scores can be used alone or fused with those of an existing retriever, and the number of passages returned is chosen for each question from the distribution of scores. We evaluate MANTRA on the Mahābhārata, a Sanskrit Itihāsa, using the entity annotations of the Mahānāma dataset version of the text. We also present a semi-synthetic dataset of 1,536 parallel English and Sanskrit questions, generated from the chapter summaries of the Gītā Press edition and each paired with the chapter that answers it. Fused with each of 5 lexical and embedding-based retrievers, MANTRA improves both recall and mean reciprocal rank in both languages, with gains in recall of up to 25.21 percentage points. These results support the use of explicit entity annotations for retrieval in this setting. Transfer to other corpora remains to be evaluated.",
+  abbr      = {ISCLS '27},
+  selected  = {false},
+  group_work = {true},
+  bibtex_show = {true}
+}
+
+% =============================================================================
 % 2026
 % =============================================================================
 
