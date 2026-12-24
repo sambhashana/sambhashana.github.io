@@ -1,7 +1,8 @@
 source 'https://rubygems.org'
 
 gem 'jekyll'
-gem 'sass-embedded', '>= 1.79'  # color.channel() requires >= 1.79; lock was stuck at 1.69
+gem 'sass-embedded', '~> 1.79'  # color.channel() needs >= 1.79; 2.x forces jekyll-sass-converter 2 (libsass), which breaks main.css
+gem 'jekyll-sass-converter', '>= 3.0'
 
 # Core plugins that directly affect site building
 group :jekyll_plugins do
