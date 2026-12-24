@@ -14,7 +14,7 @@ The Saṁbhāṣaṇa Research Group works on NLP, computational linguistics, kn
 
 > ##### high volume of applications
 >
-> Due to the large number of enquiries we receive, we are unable to respond to every message individually. Applications are reviewed periodically, and processing may take several weeks. Only shortlisted applicants will be contacted.
+> Due to the large number of enquiries we receive, we are unable to respond to every message individually. Applications are reviewed periodically, and processing can take up to 3–4 months. Only shortlisted applicants will be contacted. Please do not send follow-up emails; they do not speed up review.
 {: .block-warning }
 
 <br>
@@ -83,7 +83,7 @@ To express interest in working with the group, fill out the application form and
   <i class="fa-solid fa-arrow-up-right-from-square"></i> Fill out the Application Form
 </a>
 
-> ##### apply **only** through the form
+> ##### apply **ONLY** through the form
 >
 > Applications sent by email will not be considered. Shortlisted applicants will be contacted by email and may be invited to a brief discussion of their submitted work and research interests.
 {: .block-warning }
